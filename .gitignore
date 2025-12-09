@@ -1,0 +1,51 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+
+# ---- Virtual env ----
+venv/
+.env/
+.env.bak/
+venv.bak/
+
+# ---- FastAPI / Uvicorn ----
+*.log
+
+# ---- Environment variables ----
+.env.local
+*.env
+
+# ---- IDEs ----
+.vscode/
+.idea/
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+
+# ---- Testing ----
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ---- MyPy ----
+.mypy_cache/
+
+# ---- Pydantic ----
+.pydantic/
+
+# ---- SQLite (caso use SQLite no dev) ----
+*.db
+*.sqlite3
+
+# ---- Docker ----
+*.pid
+
+# ---- Cache geral ----
+.cache/
